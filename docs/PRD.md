@@ -427,7 +427,7 @@ Marks a task as done from the command line.
 
 ## Technical Requirements
 
-- **Language**: Go 1.26+
+- **Language**: Go 1.27.5+
 - **Database**: SQLite via modernc.org/sqlite (pure Go)
 - **MCP SDK**: github.com/mark3labs/mcp-go
 - **CLI**: github.com/spf13/cobra, github.com/charmbracelet/fang (styled help, version, completions)
